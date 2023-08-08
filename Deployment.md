@@ -12,7 +12,7 @@ https://github.com/WhateverItWorks/Watchtower
 
 ```
 apt install git
-https://github.com/WhateverItWorks/My-LanguageTool-Docker-Compose.git lang
+git clone https://github.com/WhateverItWorks/LanguageTool.git lang
 cd lang
 nano docker-compose.yml
 docker-compose up -d
